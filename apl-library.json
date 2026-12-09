@@ -1,20 +1,20 @@
 {
-  "name": "yt_dlp_helper",
-  "package": "yt-dlp-helper",
-  "version": "1.0.0",
-  "title": "مكتبة yt_dlp_helper — مكتبة ytdlphelper للغة APL للغة APL",
-  "description": "مكتبة ytdlphelper للغة APL. كلمات عربية للغة APL تلف حزمة ytdlphelper.",
-  "entry": "yt_dlp_helper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yt-dlp-helper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yt_dlp_helper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yt_dlp_helper"
+ "name": "yt_dlp_helper",
+ "package": "yt-dlp-helper",
+ "version": "1.0.0",
+ "title": "مكتبة yt_dlp_helper للغة APL",
+ "description": "مكتبة ytdlphelper للغة APL. كلمات عربية للغة APL تلف حزمة ytdlphelper.",
+ "entry": "yt_dlp_helper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yt-dlp-helper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yt_dlp_helper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yt_dlp_helper"
 }
