@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة yt_dlp_helper للغة APL
 
 مكتبة ytdlphelper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ytdlphelper`.
